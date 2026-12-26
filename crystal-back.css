@@ -1,0 +1,34 @@
+.shiny-text {
+  position: relative;
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.shiny-text__glow {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: blur(0.14em);
+  pointer-events: none;
+  user-select: none;
+}
+:is(a,button).crystal-back{display:block;position:relative;z-index:1;padding:0;cursor:pointer;--ease:cubic-bezier(.21,.78,.25,1);font:800 clamp(14px,1.63333vh,19.333px)/1 Kanit,sans-serif;letter-spacing:.025em}
+:is(a,button).crystal-back::before{content:"";position:absolute;inset:0 0 0 -50%}
+:is(a,button).crystal-back .shiny-text{display:block;line-height:max(46px,2.2em);padding-left:2.94em}
+:is(a,button).crystal-back .crystal{position:absolute;width:2.42em;left:0;top:50%;translate:0 -50%;pointer-events:none}
+:is(a,button).crystal-back:is(:hover,:focus-visible) .crystal{transform:translateX(-.16em);filter:saturate(0) brightness(1.55) drop-shadow(0 0 4px #d5eeff55)}
+:is(a,button).crystal-back:focus-visible{outline:2px solid #8ee6ff;outline-offset:4px}
+:is(a,button).crystal-back:active{opacity:.74}
+@media(prefers-reduced-motion:no-preference){
+ :is(a,button).crystal-back .crystal{transition:transform .4s var(--ease),filter .52s ease}
+ :is(a,button).crystal-back:is(:hover,:focus-visible) .glint{animation:refract .48s .12s ease-out}
+ @keyframes refract{from{transform:translateX(155px)}to{transform:translateX(0)}}
+}
+a.crystal-back::after{display:none}

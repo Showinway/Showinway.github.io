@@ -1,0 +1,1 @@
+window.onerror=(m,u,l)=>document.querySelector('#msg').textContent=m+' '+l

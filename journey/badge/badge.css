@@ -1,0 +1,11 @@
+.lanyard{position:relative;width:100%;height:100%;overflow:hidden}.lanyard-canvas{display:block;width:100%;height:100%}
+h1{top:9vh;left:5vw;font-size:min(7.8vw,14vh);visibility:hidden}
+p{top:77%;font-size:min(1.88vw,3.45vh);line-height:1.35}
+#sign{position:fixed;z-index:2;pointer-events:none}
+#badge{position:fixed;z-index:3;top:var(--y);left:var(--x);transform:translateX(-50%);width:45vw;height:calc(75vh - var(--y))}
+#badge{filter:drop-shadow(2px 2px 2px #0009)}
+#badge:after{content:'';position:absolute;pointer-events:none;top:0;left:50%;translate:-50%;width:var(--band);height:var(--wrap);background:linear-gradient(#090d15 0%,#1e2939 8%,#657389 14%,#333e50 21%,#1e2634ee 31%,#15203244 60%,transparent);box-shadow:inset 1px 0 #bccfeb55,inset -1px 0 #b6c5e544}
+#badge:before{content:'';position:absolute;top:0;left:50%;translate:-50%;width:var(--band);height:var(--band);border-radius:42% 42% 0 0;background:#131a27;transform:translateY(-16%)}
+#badge,#sign{opacity:0;transition:opacity .45s ease}
+body.about #badge,body.about #sign{opacity:1}
+body:not(.about) #badge{pointer-events:none}
